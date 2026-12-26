@@ -1,0 +1,17 @@
+{
+  "name": "benchroom",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "smoke": "node tests/browser.js",
+    "start": "node scripts/serve.js",
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3"
+  }
+}
